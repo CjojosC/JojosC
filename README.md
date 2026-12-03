@@ -18,3 +18,9 @@ Arşiv manga/anime canon’undaki veya Araki’nin açıkça doğruladığı bil
 
 Aramada `/` ile odaklanabilir, ok tuşlarıyla sonuç seçebilir ve `Enter` ile açabilirsiniz. `Escape` panelleri kapatır. Hareket azaltma tercihi animasyonu kapatır.
 
+
+## Geçici kapanış ekranı
+
+Site açıldığında bakım/kapanış mesajı gösterilir. Sayı alanına 522 yazıldığında özel mesaj ekranı açılır. Bu ekran maintenance.js ve maintenance.css dosyalarından düzenlenebilir.
+
+İlk bakım ekranında kullanıcının sağladığı Josuke Higashikata görseli ssets/maintenance/josuke-higashikata.webp dosyasından yüklenir.
