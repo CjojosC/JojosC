@@ -86,3 +86,11 @@
  .countdown-unit strong{font-size:clamp(22px,7.5vw,31px)}
  .countdown-unit span{font-size:7px;letter-spacing:.08em}
 }
+/* Angular type for the maintenance and New Year screen */
+.maintenance-screen{font-family:var(--body,'Rajdhani','DM Sans',Arial,sans-serif)}
+.maintenance-brand,.maintenance-copy h1,.maintenance-subtitle,.countdown-unit strong{font-family:var(--display,'Teko','Barlow Condensed',Impact,sans-serif)}
+.maintenance-brand{font-size:24px;font-weight:600;letter-spacing:.09em}
+.maintenance-copy h1{font-weight:700;letter-spacing:-.012em;line-height:.9}
+.maintenance-subtitle{font-weight:600;letter-spacing:.035em}
+.maintenance-kicker,.maintenance-status,.maintenance-footer,.countdown-heading,.countdown-unit span,.countdown-destination{font-family:var(--body,'Rajdhani','DM Sans',Arial,sans-serif);font-weight:700}
+.countdown-unit strong{font-weight:600;letter-spacing:.025em}

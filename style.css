@@ -133,3 +133,11 @@ body{background:#0b0c12}
 .profile-panel,.stand-panel{border-color:#3a3d49}
 .search-wrap{border-radius:0;box-shadow:7px 7px 0 rgba(255,54,93,.27)}
 .character-card,.part-filter,.search-result,.stand-card{border-radius:0}
+/* Angular JoJo display and body typography */
+:root{--display:'Teko','Barlow Condensed',Impact,sans-serif;--body:'Rajdhani','DM Sans',Arial,sans-serif}
+body{font-family:var(--body)}
+.hero h1,.section-heading h2,.character-card h3{font-family:var(--display)}
+.hero h1{font-weight:700;letter-spacing:-.012em}
+.section-heading h2{font-weight:700}
+.character-card h3{font-weight:600;letter-spacing:.025em}
+.brand{font-family:var(--display);font-weight:600}
