@@ -34,7 +34,7 @@
 #profilePanel .event-list li{border-color:#67586a;color:#e3dbe4}
 #profilePanel .event-list li:before{box-shadow:0 0 12px rgba(239,56,123,.8)}
 #profilePanel .profile-source{color:#b3a7b6}
-#profilePanel .profile-source a{color:#ff82b3}
+#profilePanel .profile-source a{color:#ff82b3;text-decoration:underline;text-underline-offset:3px}.profile-source a:hover,.profile-source a:focus-visible{color:#fff;text-decoration-thickness:2px}.profile-source a:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
 .profile-effects{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;opacity:.9;background:radial-gradient(ellipse at 72% 28%,rgba(118,74,154,.25),transparent 48%),radial-gradient(circle at 8% 90%,rgba(239,56,123,.12),transparent 37%),repeating-linear-gradient(135deg,transparent 0 54px,rgba(238,219,247,.025) 55px 56px,transparent 57px 108px)}
 .profile-effects:before{content:attr(data-label);position:absolute;right:-.06em;top:32%;max-width:100%;white-space:nowrap;overflow:hidden;font:900 clamp(64px,13vw,170px)/.8 var(--display);letter-spacing:-.035em;color:rgba(255,255,255,.018);-webkit-text-stroke:1px rgba(237,213,242,.12);transform:rotate(-8deg);text-shadow:0 10px 50px #0006}
 .profile-effects:after{content:"";position:absolute;width:min(68vw,650px);aspect-ratio:1;right:-7%;top:7%;border-radius:50%;border:1px solid rgba(241,218,247,.11);background:repeating-radial-gradient(circle,transparent 0 43px,rgba(235,205,248,.055) 44px 45px,transparent 46px 76px);mask-image:linear-gradient(135deg,#000 2%,transparent 75%);animation:profile-orbit 36s linear infinite}
