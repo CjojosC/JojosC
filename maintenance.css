@@ -48,17 +48,41 @@
 .maintenance-glyph{z-index:0}
 @media(max-width:700px){.maintenance-portrait{height:310px;max-height:none;max-width:72%;right:-2%;bottom:0;opacity:.8;mask-image:linear-gradient(90deg,transparent 0%,#000 17%,#000 93%,transparent 100%),linear-gradient(0deg,transparent 0%,#000 9%,#000 91%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 17%,#000 93%,transparent 100%),linear-gradient(0deg,transparent 0%,#000 9%,#000 91%,transparent 100%)}.maintenance-glyph{opacity:.5}}
 .maintenance-portrait{mask-image:none!important;-webkit-mask-image:none!important}
-#closedPage{background-color:#15131a;background-image:linear-gradient(90deg,rgba(13,11,17,.17),rgba(13,11,17,.08)),linear-gradient(0deg,rgba(13,11,17,.36),rgba(13,11,17,.04) 62%),url('assets/maintenance/jotaro-kujo.jpg');background-position:center,center,center 35%;background-size:cover,cover,cover;background-repeat:no-repeat}
+#closedPage{background-color:#15131a;background-image:linear-gradient(90deg,rgba(13,11,17,.17),rgba(13,11,17,.08)),linear-gradient(0deg,rgba(13,11,17,.36),rgba(13,11,17,.04) 62%),url('assets/maintenance/giorno-new-year.jpg');background-position:center,center,center 35%;background-size:cover,cover,cover;background-repeat:no-repeat}
 #closedPage:before{opacity:.08}
 #closedPage .maintenance-art{display:none}
 #closedPage .maintenance-content{justify-content:flex-end}
 #closedPage .maintenance-copy{width:min(560px,54%);margin-left:auto;padding:clamp(23px,3vw,38px);background:linear-gradient(135deg,rgba(17,14,22,.92),rgba(17,14,22,.75));border-left:2px solid var(--maint-pink);backdrop-filter:blur(4px);box-shadow:0 18px 58px rgba(0,0,0,.28)}
-@media(max-width:700px){#closedPage{background-image:linear-gradient(0deg,rgba(13,11,17,.56),rgba(13,11,17,.1) 72%),url('assets/maintenance/jotaro-kujo.jpg');background-position:center,32% center}#closedPage .maintenance-content{justify-content:center}#closedPage .maintenance-copy{width:100%;margin:0;padding:22px 20px;background:rgba(17,14,22,.83);backdrop-filter:blur(5px)}}
+@media(max-width:700px){#closedPage{background-image:linear-gradient(0deg,rgba(13,11,17,.56),rgba(13,11,17,.1) 72%),url('assets/maintenance/giorno-new-year.jpg');background-position:center,32% center}#closedPage .maintenance-content{justify-content:center}#closedPage .maintenance-copy{width:100%;margin:0;padding:22px 20px;background:rgba(17,14,22,.83);backdrop-filter:blur(5px)}}
 
 #messagePage{background-color:#15131a;background-image:linear-gradient(rgba(15,13,20,.79),rgba(15,13,20,.83)),url('assets/maintenance/special-message-background.webp');background-size:cover,cover;background-position:center,center 39%;background-repeat:no-repeat}#messagePage:before{opacity:.08}@media(max-width:700px){#messagePage{background-position:center,52% center}}
 
 #closedPage{position:relative;isolation:isolate;background-image:none!important}
-#closedPage:after{content:"";position:absolute;inset:-6px;z-index:0;pointer-events:none;background-image:linear-gradient(90deg,rgba(13,11,17,.17),rgba(13,11,17,.08)),linear-gradient(0deg,rgba(13,11,17,.36),rgba(13,11,17,.04) 62%),url('assets/maintenance/jotaro-kujo.jpg');background-position:center,center,center 38%;background-size:cover,cover,cover;background-repeat:no-repeat;filter:blur(.55px);transform:scale(1.006)}
+#closedPage:after{content:"";position:absolute;inset:-6px;z-index:0;pointer-events:none;background-image:linear-gradient(90deg,rgba(13,11,17,.17),rgba(13,11,17,.08)),linear-gradient(0deg,rgba(13,11,17,.36),rgba(13,11,17,.04) 62%),url('assets/maintenance/giorno-new-year.jpg');background-position:center,center,center 38%;background-size:cover,cover,cover;background-repeat:no-repeat;filter:blur(.55px);transform:scale(1.006)}
 #closedPage:before{z-index:1;opacity:.08}
 #closedPage>.maintenance-header,#closedPage>.maintenance-content,#closedPage>.maintenance-footer{z-index:2}
-@media(max-width:700px){#closedPage:after{background-image:linear-gradient(0deg,rgba(13,11,17,.56),rgba(13,11,17,.1) 72%),url('assets/maintenance/jotaro-kujo.jpg');background-position:center,32% center}}
+@media(max-width:700px){#closedPage:after{background-image:linear-gradient(0deg,rgba(13,11,17,.56),rgba(13,11,17,.1) 72%),url('assets/maintenance/giorno-new-year.jpg');background-position:center,32% center}}
+/* Darker, sharper maintenance page and New Year timer */
+#closedPage:after{background-image:linear-gradient(90deg,rgba(4,5,9,.58),rgba(5,6,10,.39) 48%,rgba(5,6,10,.63)),linear-gradient(0deg,rgba(4,5,8,.65),rgba(4,5,8,.08) 65%),url('assets/maintenance/giorno-new-year.jpg');background-position:center,center,center 38%;background-size:cover,cover,cover;filter:blur(0);transform:scale(1.006)}
+#closedPage .maintenance-copy{background:rgba(7,8,12,.9);border:1px solid rgba(255,255,255,.2);border-left:4px solid var(--maint-pink);backdrop-filter:none;box-shadow:12px 12px 0 rgba(239,56,123,.32)}
+#closedPage .maintenance-copy h1{text-shadow:3px 3px 0 rgba(0,0,0,.42)}
+#closedPage .maintenance-header,#closedPage .maintenance-footer{border-color:rgba(255,255,255,.22)}
+#closedPage:before{opacity:.12}
+.newyear-countdown{width:min(540px,100%);margin-top:25px;padding:15px 16px 11px;background:rgba(5,6,10,.95);border:1px solid rgba(244,206,68,.46);border-left:4px solid var(--maint-yellow);box-shadow:8px 8px 0 rgba(239,56,123,.22)}
+.countdown-heading{display:flex;align-items:center;gap:9px;color:#e6e7ec;font:700 9px var(--body,'DM Sans',Arial,sans-serif);letter-spacing:.18em}
+.countdown-heading>span:last-child{color:var(--maint-yellow)}
+.countdown-rule{width:20px;height:2px;background:var(--maint-pink)}
+.countdown-units{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:12px}
+.countdown-unit{min-width:0;padding:9px 8px 7px;display:flex;flex-direction:column;gap:5px;background:#0c0d12;border:1px solid #373944}
+.countdown-unit strong{color:#fff;font:900 clamp(24px,4vw,39px)/.9 var(--display,'Barlow Condensed',Impact,sans-serif);font-variant-numeric:tabular-nums;letter-spacing:.015em}
+.countdown-unit span{color:#c7c8d0;font-size:8px;font-weight:700;letter-spacing:.13em}
+.countdown-destination{margin:10px 0 0;color:#9295a1;font-size:8px;font-weight:700;letter-spacing:.13em}
+@media(max-width:700px){
+ #closedPage:after{background-image:linear-gradient(0deg,rgba(4,5,8,.72),rgba(4,5,8,.19) 78%),url('assets/maintenance/giorno-new-year.jpg');background-position:center,center 34%}
+ #closedPage .maintenance-copy{background:rgba(6,7,11,.92);box-shadow:8px 8px 0 rgba(239,56,123,.28)}
+ .newyear-countdown{margin-top:20px;padding:12px 10px 9px}
+ .countdown-units{gap:4px}
+ .countdown-unit{padding:8px 5px 6px}
+ .countdown-unit strong{font-size:clamp(22px,7.5vw,31px)}
+ .countdown-unit span{font-size:7px;letter-spacing:.08em}
+}
